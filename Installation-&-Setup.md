@@ -1,35 +1,33 @@
 Follow these steps to get the project running on your local machine.
 
 1. Prerequisites
-Python 3 (must be installed on your system)
+ Python 3 (must be installed on your system)
 
-pip (Python's package installer, usually included with Python)
+ pip (Python's package installer, usually included with Python)
 
 2. Get the Code & Data
-Clone or Download the Repository:
+ Clone or Download the Repository:
 
-git clone https://github.com/your-username/co2-emissions-explorer.git
+ git clone https://github.com/your-username/co2-emissions-explorer.git
 
-OR, download the ZIP and extract it.
+ OR, download the ZIP and extract it.
 
-Download the Dataset:
+ Download the Dataset:
 
-Go to the Kaggle dataset page: https://www.kaggle.com/datasets/danielrpdias/co2-and-greenhouse-gas-emissions.
+ Go to the Kaggle dataset page: https://www.kaggle.com/datasets/danielrpdias/co2-and-greenhouse-gas-emissions.
 
-Download the owid-co2-data.csv file.
+ Download the owid-co2-data.csv file.
 
-Place this file in the root of your project folder, alongside main.py.
+ Place this file in the root of your project folder, alongside main.py.
 
 3. Install Dependencies
-Open a terminal or Command Prompt, navigate into your project folder, and run:
+ Open a terminal or Command Prompt, navigate into your project folder, and run:
 
-Bash
+ pip install pandas numpy
 
-pip install pandas numpy
 4. Run the Project
-Once the libraries are installed, you can start the application by running main.py:
+ Once the libraries are installed, you can start the application by running main.py:
 
-Bash
+ python main.py
 
-python main.py
-If the dataset is found, you will see the "Data loaded successfully." message and the main menu will appear.
+ If the dataset is found, you will see the "Data loaded successfully." message and the main menu will appear.
