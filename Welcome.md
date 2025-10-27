@@ -7,6 +7,6 @@ This is the central documentation hub for the "Global CO2 Emissions Explorer," a
 
 [Features (How to Use)](https://github.com/kenthusian/co2-emissions-explorer/wiki/Features-(How-to-Use))
 
-Project Structure
+[Project Structure](https://github.com/kenthusian/co2-emissions-explorer/wiki/Project-Structure)
 
-Dataset
+[Dataset](https://github.com/kenthusian/co2-emissions-explorer/wiki/Dataset)
