@@ -1,1 +1,3 @@
-Welcome to the co2-emissions-explorer wiki!
+Welcome! This project is a menu-driven Python application designed to make exploring complex environmental data easy and accessible to everyone. It uses the Pandas and Numpy libraries to parse and analyze the comprehensive "Our World in Data" CO2 emissions dataset.
+
+The main goal is to provide a simple interface for users to ask complex questions without needing to write any code. This project was developed as the Assessment 6 project for the BACSE101: Problem Solving using Python course at VIT.
