@@ -3,7 +3,7 @@ This is the central documentation hub for the "Global CO2 Emissions Explorer," a
 
 [Home](https://github.com/kenthusian/co2-emissions-explorer/wiki)
 
-Installation & Setup
+[Installation & Setup](https://github.com/kenthusian/co2-emissions-explorer/wiki/Installation-&-Setup)
 
 Features (How to Use)
 
