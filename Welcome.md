@@ -5,7 +5,7 @@ This is the central documentation hub for the "Global CO2 Emissions Explorer," a
 
 [Installation & Setup](https://github.com/kenthusian/co2-emissions-explorer/wiki/Installation-&-Setup)
 
-Features (How to Use)
+[Features (How to Use)](https://github.com/kenthusian/co2-emissions-explorer/wiki/Features-(How-to-Use))
 
 Project Structure
 
